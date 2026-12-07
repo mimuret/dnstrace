@@ -3,7 +3,7 @@ module github.com/mimuret/dnstrace
 go 1.26.0
 
 require (
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
